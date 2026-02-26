@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-NACM980707HBCJMG08
+NACM980707HBCJMG08
